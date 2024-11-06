@@ -8,7 +8,6 @@ Welcome to the Microsoft Teams Chat Bot documentation. This bot, powered by Azur
 - **Azure Bot Service:** Leverage Azure's robust infrastructure for reliable and scalable bot operations.
 - **Data Retrieval:**
   - **ConnectWise Integration:** Access and manage ConnectWise data effortlessly.
-  - **SQL Database Access:** Query and retrieve information from your SQL databases.
 - **Extensibility:** Designed with scalability in mind, allowing for future integrations with additional data sources.
 
 ## Getting Started
