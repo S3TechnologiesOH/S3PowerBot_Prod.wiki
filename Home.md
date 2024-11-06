@@ -45,6 +45,4 @@ After installation and login, you can use the following commands with S3 Power B
 - **Retrieve a Ticket**: Use the command `/ticket {ticket number}` to retrieve details for a specific ConnectWise ticket.
   - Example: `/ticket 12345` will return information about ticket number 12345.
 
-- **Submit a Bug Report**: You can also submit bug reports via the **Help** page in Teams.
-
-With these steps complete, you’re ready to start using S3 Power Bot to streamline your workflow within Microsoft Teams!
+- **Submit a Bug Report**: You can also submit bug reports via the **Help** page in the bot. Simply go to **Help** -> **Submit Bug Report** -> **Enter Information**. This will automatically send a bug report to the dev team.
