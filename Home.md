@@ -25,7 +25,7 @@ To begin using the S3 Power Bot, follow the detailed installation and setup inst
 3. **Find S3 Power Bot**:
    - Within the Apps panel, locate **Built for your org** to find applications specific to your organization.
    - Search for **S3 Power Bot**. Look for the bot with the S3 logo.
-   - **Important**: Be sure to select the bot with the S3 logo. Do not add the one without the logo, as it may not be the correct bot for your organization.
+   - **Important**: Select the bot with the S3 logo. Do not add the app with the "D" logo, as that is the Dev version of the bot for testing.
 
 4. **Add the Bot to Teams**:
    - Click on **S3 Power Bot** with the S3 logo and follow the prompts to add it to your Teams environment.
