@@ -1,4 +1,3 @@
-# Sales Automation through Apollo.io
 
 This page explains the functionality behind the new backend feature that automates the creation of Opportunities in ConnectWise based on changes in Apollo.io deals.
 
